@@ -5,12 +5,12 @@ A Python and Streamlit prototype for checking news and article credibility from 
 ---
 
 ## How It Works
-- `app.py` — Streamlit web interface for pasting text, entering URLs, or uploading PDFs/images.
-- `ingest.py` — Extracts text from web pages (`BeautifulSoup`), PDFs (`pdfplumber`), and images (`pytesseract`), and checks language (`langdetect`).
-- `analyzer.py` — Splits sentences (NLTK with regex fallback), builds an extractive summary, and calculates a 0–100 heuristic score.
-- `backend.py` — Sends claims to OpenRouter (`meta-llama/llama-3-8b-instruct`) when `OPENROUTER_API_KEY` is provided, and falls back to offline mode when no key is set.
-- `config.py` — Reads `OPENROUTER_API_KEY` from environment variables or Streamlit secrets (never hardcoded in Git; see `SECURITY_NOTES.md`).
-- `utils.py` — Caching, hashing, and safe JSON parsing helpers for model outputs.
+- `app.py` -- Streamlit web interface for pasting text, entering URLs, or uploading PDFs/images.
+- `ingest.py` -- Extracts text from web pages (`BeautifulSoup`), PDFs (`pdfplumber`), and images (`pytesseract`), and checks language (`langdetect`).
+- `analyzer.py` -- Splits sentences (NLTK with regex fallback), builds an extractive summary, and calculates a 0-100 heuristic score.
+- `backend.py` -- Sends claims to OpenRouter (`meta-llama/llama-3-8b-instruct`) when `OPENROUTER_API_KEY` is provided, and falls back to offline mode when no key is set.
+- `config.py` -- Reads `OPENROUTER_API_KEY` from environment variables or Streamlit secrets (never hardcoded in Git; see `SECURITY_NOTES.md`).
+- `utils.py` -- Caching, hashing, and safe JSON parsing helpers for model outputs.
 
 ---
 

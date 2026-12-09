@@ -1,4 +1,4 @@
-# Fake News Detector AI — Deployment URL
+# Fake News Detector AI -- Deployment URL
 
 You can view the live deployed app here:
 

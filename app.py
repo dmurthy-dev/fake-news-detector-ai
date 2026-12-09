@@ -33,7 +33,7 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # --- Header and Help ---
-st.title("🕵️ Fake News Detector")
+st.title("\U0001F575\uFE0F Fake News Detector")
 st.caption("Check news credibility instantly with AI & transparent scoring.")
 
 with st.expander("ℹ️ How to use this tool (click to expand)", expanded=False):
