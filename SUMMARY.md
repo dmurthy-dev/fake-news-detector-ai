@@ -1,18 +1,12 @@
 # Summary
-Project: Fake News Detector — Student Edition
 
-Purpose:
-- Provide a simple educational tool to evaluate article credibility with transparent heuristics and optional LLM assistance.
+Project: Fake News Detector AI
 
-Key changes made during stabilization:
-- Fixed crash caused by NLTK `punkt_tab` missing by adding a deterministic fallback sentence-splitter.
-- Added robust session_state usage and guarded calls to avoid startup crashes.
-- Reorganized config secret access to prefer environment or Streamlit secrets.
-- Added documentation and deployment instructions for Streamlit Cloud.
+## Purpose
+Evaluate article credibility from text, URLs, PDFs, or images using transparent local scoring rules and optional AI fact-checking.
 
-Deployment path:
-- Recommended: Streamlit Cloud.
-- Local: venv + `pip install -r requirements.txt`. Optional conda for heavy dependencies.
-
-Security:
-- API keys must be injected via Streamlit Secrets or environment variables. See `SECURITY_NOTES.md`.
+## Key Stabilization Notes
+- Added a regex fallback sentence splitter so missing NLTK `punkt_tab` data does not crash startup.
+- Guarded `session_state` handling and JSON parsing so malformed AI replies do not break the UI.
+- Switched API key loading (`config.py`) to read only from environment variables or Streamlit secrets, falling back cleanly to offline mode when no key is set.
+- See `SECURITY_NOTES.md` and `README_RUN.md` for setup and secret-handling notes.

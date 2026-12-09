@@ -16,4 +16,4 @@
 
 ## Reviewer guidance
 - When reviewing the repo, ensure `.streamlit/secrets.toml` is absent.
-- If a key must be shared with a reviewer for grading, share via a secure channel (not in GitHub issues/PR comments).
+- If a key must be shared with an authorized reviewer, share via a secure channel (not in GitHub issues/PR comments).

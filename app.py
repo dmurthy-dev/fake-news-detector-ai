@@ -33,7 +33,7 @@ st.markdown(f"""
 """, unsafe_allow_html=True)
 
 # --- Header and Help ---
-st.title("🕵️ Fake News Detector — Student Edition")
+st.title("🕵️ Fake News Detector")
 st.caption("Check news credibility instantly with AI & transparent scoring.")
 
 with st.expander("ℹ️ How to use this tool (click to expand)", expanded=False):
@@ -239,5 +239,5 @@ else:
     st.info("Paste article text, enter a URL, or upload a file to begin.")
 
 st.markdown("---")
-st.caption("Made for students. No guarantee of accuracy. Use responsibly.")
+st.caption("Local heuristics with optional AI fact-checking. Verify important claims independently.")
 # End of app.py
